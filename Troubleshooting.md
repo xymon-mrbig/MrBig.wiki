@@ -1,4 +1,4 @@
-OK, you have installed according to the instructions, you have configured until you're blue but the piece of XXX won't work.
+OK, you have [[installed according to the instructions|Install]], you have [[configured|Configure]] until you're blue but the piece of XXX won't work.
 
 ## Has the service been installed and started?
 Type "net start mrbig". The reply will look different depending on whether the service has been installed and/or started:
