@@ -9,7 +9,7 @@ Alternatively if we use minicfg:
 
 Other available options in mrbig.cfg can be seen in the file mrbig.cfg.dist, which comes with Mr Big.
 
-Full list of options.
+[[Full list of options|Options]]
 
 It is not necessary to restart the service after changing the configuration.
 
