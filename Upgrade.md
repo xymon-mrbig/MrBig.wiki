@@ -7,4 +7,4 @@ Do this to upgrade Mr Big to the latest version:
 
 The service can of course be stopped and started using the GUI that comes with Windows.
 
-The procedure to upgrade from Quest's client is described under installation.
+The procedure to upgrade from Quest's client is described under [[installation.|Install]]
