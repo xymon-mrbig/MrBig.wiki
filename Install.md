@@ -12,4 +12,4 @@ Run these commands in a CMD window in the same directory:
 
 This assumes that minicfg is used for centralized configuration, and that minicfg is running on host 10.0.4.5, port 27016. This port is used because 27015 was taken by Counterstrike. If minicfg is not used, every client must be configured locally; keep reading.
 
-Reports from the new client should start appearing within 5-10 minutes. No processes or services are monitored until this has been configured.
+Reports from the new client should start appearing within 5-10 minutes. No processes or services are monitored until this has been [[configured.|Configure]]
