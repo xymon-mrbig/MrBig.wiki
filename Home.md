@@ -1,0 +1,1 @@
+Mr Big is a Windows client for Xymon (previously Hobbit), Quest's Big Brother and other compatible products. It is free software developed by Qbranch in Sweden.
