@@ -14,6 +14,7 @@ Options under the [mrbig] heading
 	machine hostname (default: localhost)
 	port port (default: 1984)
 	display hostname|ipaddress[:port] (no default)
+	report_size bytes (default: 16384)
 	sleep seconds (default: 300)
 	loop seconds (default: INT_MAX)
 	bootyellow minutes (default: 60)
